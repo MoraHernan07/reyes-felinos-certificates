@@ -1,0 +1,7 @@
+out/
+cache/
+broadcast/
+.env
+echidna-corpus/
+crytic-export/
+*.zip
